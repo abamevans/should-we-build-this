@@ -34,4 +34,4 @@ Name the decider, the one person who owns the call. When a 1 is accepted, this i
 
 An explicit request wins. If the person asked you to run this gate, the gate comes before the build. If they asked for the full gate, run the full gate.
 
-Then: [designer-agent-rules](https://github.com/abamevans/designer-agent-rules) for how to build the slice, [design-review-checks](https://github.com/abamevans/design-review-checks) before you call the slice done, and [definition-of-done](https://github.com/abamevans/definition-of-done) only when it is time to ship.
+Then: [designer-agent-rules](https://github.com/adamevansdesign/designer-agent-rules) for how to build the slice, [design-review-checks](https://github.com/adamevansdesign/design-review-checks) before you call the slice done, and [definition-of-done](https://github.com/adamevansdesign/definition-of-done) only when it is time to ship.
